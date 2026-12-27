@@ -18,5 +18,9 @@
 8. 在 C:\Addins\md-cell-preview 目录打开命令行，执行命令 node server.js 启动服务，正常应返回 MD Cell Preview: https://localhost:3000/taskpane.html (静态目录C:\Addins\md-cell-preview)
 9. 「开始」选项卡出现 MD 预览 按钮，点开任务窗格
 10. 选择markdown文字所在单元格或区域，并刷新，即可在任务窗格查看效果
+11. 未尽事宜请查看项目中的 使用说明.md
 
+**（本工具使用AI辅助制作）**
+
+效果图
 ![效果](https://github.com/pigrass/Markdown-Cell-Preview-in-Excel/blob/main/preview.png?raw=true)
